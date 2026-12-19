@@ -1,0 +1,12 @@
+{
+  "name": "sky-lantern-run",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A sunset ring-run flight game over a procedural archipelago.",
+  "scripts": {
+    "start": "node serve.ts",
+    "check": "node --check game/src/main.js && node --check game/src/world.js && node --check game/src/render.js"
+  },
+  "license": "MIT"
+}
